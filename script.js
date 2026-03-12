@@ -24,11 +24,11 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     };
 
-    initObserver();
-
     navButtons.forEach(btn => {
         btn.addEventListener('click', () => {
             const targetId = btn.getAttribute('data-target');
+
+            window.history.pushState(null, null, `#${targetId}`);
 
             navButtons.forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
@@ -59,4 +59,14 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
+
+    const currentHash = window.location.hash.substring(1);
+    if (currentHash === 'trang-an' || currentHash === 'cong-chieng') {
+        const activeBtn = document.querySelector(`.nav-btn[data-target="${currentHash}"]`);
+        if (activeBtn) {
+            activeBtn.click();
+        }
+    } else {
+        initObserver();
+    }
 });
