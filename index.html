@@ -6,7 +6,7 @@
     <title>Thuyết trình Di sản Văn hóa</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="./240653974_385709319576834_1474524680958880120_n-removebg-preview.png">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
 </head>
 <body>
     <nav class="navbar">
@@ -17,11 +17,20 @@
         </ul>
     </nav>
 
+    <button id="sound-control" class="sound-control">
+        <svg id="sound-icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><line x1="23" y1="9" x2="17" y2="15"></line><line x1="17" y1="9" x2="23" y2="15"></line></svg>
+        <svg id="sound-icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;"><path d="M11 5L6 9H2v6h4l5 4V5z"></path><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+    </button>
+    <audio id="bg-audio" loop></audio>
+
     <main class="container">
         <section id="trang-an" class="heritage-section active">
-            <header class="hero">
-                <h1 class="title">Quần thể danh thắng Tràng An</h1>
-                <p class="subtitle">Kiệt tác thiên nhiên & Dấu ấn lịch sử</p>
+            <header class="hero hero-trang-an">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="title fade-up">Quần thể danh thắng Tràng An</h1>
+                    <p class="subtitle fade-up delay">Kiệt tác thiên nhiên & Dấu ấn lịch sử</p>
+                </div>
             </header>
 
             <div class="video-container">
@@ -72,9 +81,12 @@
         </section>
 
         <section id="cong-chieng" class="heritage-section">
-            <header class="hero">
-                <h1 class="title">Không gian văn hóa Cồng chiêng Tây Nguyên</h1>
-                <p class="subtitle">Âm vang đại ngàn - Kiệt tác truyền khẩu của nhân loại</p>
+            <header class="hero hero-cong-chieng">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h1 class="title fade-up">Cồng chiêng Tây Nguyên</h1>
+                    <p class="subtitle fade-up delay">Âm vang đại ngàn - Kiệt tác truyền khẩu của nhân loại</p>
+                </div>
             </header>
 
             <div class="video-container">
